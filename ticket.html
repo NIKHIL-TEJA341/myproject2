@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nikhil's Train Ticket — Ticket</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card ticket-page">
+      <a class="back-link" id="backToForm" href="booking.html">← Book another</a>
+
+      <div id="ticket" class="ticket colorful">
+        <div class="ticket-header">
+          <div class="brand">
+            <div class="logo">NT</div>
+            <div class="brand-text">
+              <div class="brand-title">Nikhil's Railways</div>
+              <div class="brand-sub">E-Ticket (Demo)</div>
+            </div>
+          </div>
+          <div class="journey">
+            <div class="j-from" id="t-from">HYD</div>
+            <div class="j-arrow">→</div>
+            <div class="j-to" id="t-to">MAN</div>
+          </div>
+        </div>
+
+        <div class="ticket-body">
+          <div class="left">
+            <h3 id="t-name">Passenger Name</h3>
+            <div class="muted" id="t-info">Age • Gender</div>
+
+            <div class="meta-row">
+              <div><span class="muted">Date</span><div id="t-date">2025-11-18</div></div>
+              <div><span class="muted">Train</span><div id="t-train">12645</div></div>
+              <div><span class="muted">Class</span><div id="t-class">3A</div></div>
+            </div>
+          </div>
+
+          <div class="right">
+            <div class="pnr-block">
+              <div class="muted">PNR</div>
+              <div id="t-pnr" class="pnr">XXXXXX</div>
+            </div>
+
+            <div class="seat-block">
+              <div class="muted">Coach / Seat</div>
+              <div id="t-seat">S3 / 45</div>
+            </div>
+
+            <div id="t-mobile" class="muted contact">+91 9XXXXXXXXX</div>
+          </div>
+        </div>
+
+        <div class="ticket-footer">
+          <div class="note" id="t-note">Passenger note or type</div>
+          <div class="stripe"></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="printBtn" class="btn primary">Print Ticket</button>
+        <a id="downloadBtn" class="btn ghost" href="#">Download as PDF</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <!-- html2pdf (optional) will be used when user clicks Download as PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</body>
+</html>

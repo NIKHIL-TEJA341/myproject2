@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nikhil's Train Ticket — Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="heroPage" class="hero-page">
+    <div class="hero-card">
+      <div class="hero-left">
+        <h1 class="hero-title">Nikhil's Train Ticket</h1>
+        <p class="hero-sub">Book your journey — colorful, quick & delightful ✨</p>
+        <div class="hero-actions">
+          <!-- go to booking.html -->
+          <a id="startLink" href="booking.html" class="btn primary">Book Now</a>
+          <a id="seeDemo" href="ticket.html?demo=true" class="btn ghost">See sample ticket</a>
+        </div>
+
+        <ul class="benefits">
+          <li>Fast booking</li>
+          <li>Printable ticket</li>
+          <li>No signup — demo frontend</li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <div class="illustration">
+          <div class="ticket-mock">
+            <div class="strip left"></div>
+            <div class="center">
+              <div class="from">HYD</div>
+              <div class="arrow">→</div>
+              <div class="to">MAN</div>
+            </div>
+            <div class="strip right"></div>
+          </div>
+          <svg class="clouds" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden>
+            <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ffd6e0"/><stop offset="1" stop-color="#e6f7ff"/></linearGradient></defs>
+            <path d="M0 80 C80 0 160 160 240 80 C320 0 400 160 600 80 L600 200 L0 200 Z" fill="url(#g)" opacity="0.9"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

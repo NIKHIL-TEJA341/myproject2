@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nikhil's Train Ticket — Book</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card form-card">
+      <a class="back-link" href="index.html">← Back to home</a>
+      <h2 class="section-title">Passenger & Journey Details</h2>
+
+      <form id="ticketForm" autocomplete="off" class="form-grid">
+        <label>
+          Full name
+          <input name="name" required placeholder="John Doe" />
+        </label>
+
+        <label>
+          Age
+          <input name="age" type="number" min="0" required placeholder="25" />
+        </label>
+
+        <label>
+          Gender
+          <select name="gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </label>
+
+        <label>
+          From
+          <input name="from" required placeholder="Hyderabad (HYD)" />
+        </label>
+
+        <label>
+          To
+          <input name="to" required placeholder="Manali (MNL)" />
+        </label>
+
+        <label>
+          Date of Journey
+          <input name="date" type="date" required />
+        </label>
+
+        <label>
+          Train No.
+          <input name="train" placeholder="12645" />
+        </label>
+
+        <label>
+          Class
+          <select name="class">
+            <option>Sleeper (SL)</option>
+            <option>3A</option>
+            <option>2A</option>
+            <option>1A</option>
+            <option>CC</option>
+          </select>
+        </label>
+
+        <label>
+          Coach & Seat
+          <input name="seat" placeholder="S3 / 45" />
+        </label>
+
+        <label>
+          Mobile
+          <input name="mobile" placeholder="+91 9XXXXXXXXX" />
+        </label>
+
+        <label class="full">
+          Note / Passenger type
+          <input name="note" placeholder="Adult / Child / Prefer window" />
+        </label>
+
+        <div class="actions full">
+          <button type="submit" class="btn primary large">Show Ticket</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
